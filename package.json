@@ -1,0 +1,10 @@
+{
+  "name": "assignment2",
+  "version": "1.0.0",
+  "description": "Route Node.js Assignment 2 - Core Modules, CRUD API, and Bonus",
+  "main": "part2/server.js",
+  "scripts": {
+    "start": "node part2/server.js"
+  },
+  "license": "ISC"
+}
